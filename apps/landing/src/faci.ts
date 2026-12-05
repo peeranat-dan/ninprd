@@ -26,6 +26,17 @@ export const FACI_SINCE = 2024
 // top. The role filter already groups by role - don't group here.
 export const FACI_EXPERIENCE: FaciExperience[] = [
   {
+    title: 'Web Fundamentals + AI Coding for Non-Engineers',
+    organizer: 'P4D',
+    role: 'teaching',
+    roleLabel: 'Instructor',
+    period: '29-30 Sep 2026',
+    description:
+      'Taught a two-day in-house class for non-engineers, covering how the web works and how to build with AI coding tools without a software background.',
+    topics: ['Web fundamentals', 'AI coding', 'Teaching'],
+    url: 'https://www.facebook.com/share/p/1FcSRwrg5P/',
+  },
+  {
     title: 'Product Management Bootcamp',
     organizer: 'Skooldio',
     role: 'facilitator',
