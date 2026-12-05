@@ -30,7 +30,7 @@ export const FACI_EXPERIENCE: FaciExperience[] = [
     organizer: 'LINE MAN Wongnai',
     role: 'teaching',
     roleLabel: 'Internal speaker',
-    period: 'Nov 2026',
+    period: '20 Nov 2026',
     description:
       'Shared why we split our project out of the main webview repository, and how the move made our e2e test runs 10x faster.',
     topics: ['Web development', 'Testing', 'Public speaking'],
