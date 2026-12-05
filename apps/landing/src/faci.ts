@@ -26,6 +26,27 @@ export const FACI_SINCE = 2024
 // top. The role filter already groups by role - don't group here.
 export const FACI_EXPERIENCE: FaciExperience[] = [
   {
+    title: 'Internal talk: Moving out from main webview repository, worth it?',
+    organizer: 'LINE MAN Wongnai',
+    role: 'teaching',
+    roleLabel: 'Internal speaker',
+    period: '20 Nov 2026',
+    description:
+      'Shared why we split our project out of the main webview repository, and how the move made our e2e test runs 10x faster.',
+    topics: ['Web development', 'Testing', 'Knowledge sharing'],
+  },
+  {
+    title: 'Web Fundamentals + AI Coding for Non-Engineers',
+    organizer: 'P4D',
+    role: 'teaching',
+    roleLabel: 'Instructor',
+    period: '29-30 Sep 2026',
+    description:
+      'Taught a two-day in-house class for non-engineers, covering how the web works and how to build with AI coding tools without a software background.',
+    topics: ['Web fundamentals', 'AI coding', 'Teaching'],
+    url: 'https://www.facebook.com/share/p/1FcSRwrg5P/',
+  },
+  {
     title: 'Product Management Bootcamp',
     organizer: 'Skooldio',
     role: 'facilitator',
