@@ -32,7 +32,7 @@ export const FACI_EXPERIENCE: FaciExperience[] = [
     roleLabel: 'Internal speaker',
     period: 'Nov 2026',
     description:
-      'Shared why we split our project out of the main webview repository: flaky, slow tests were holding us back, and the move made our e2e test runs 10x faster.',
+      'Shared why we split our project out of the main webview repository, and how the move made our e2e test runs 10x faster.',
     topics: ['Web development', 'Testing', 'Public speaking'],
   },
   {
