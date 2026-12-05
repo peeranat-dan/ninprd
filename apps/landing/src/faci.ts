@@ -33,7 +33,7 @@ export const FACI_EXPERIENCE: FaciExperience[] = [
     period: '20 Nov 2026',
     description:
       'Shared why we split our project out of the main webview repository, and how the move made our e2e test runs 10x faster.',
-    topics: ['Web development', 'Testing', 'Public speaking'],
+    topics: ['Web development', 'Testing', 'Knowledge sharing'],
   },
   {
     title: 'Web Fundamentals + AI Coding for Non-Engineers',
