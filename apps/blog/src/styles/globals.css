@@ -367,6 +367,13 @@
     flex: 0 0 100%;
     scroll-snap-align: start;
   }
+  /* Slides stretch to the tallest one; crop shorter images to match so mixed
+     aspect ratios line up. The lightbox still shows the uncropped photo. */
+  .article-content .carousel .carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 
   @media (min-width: 640px) {
     .article-content .carousel .carousel-track {
